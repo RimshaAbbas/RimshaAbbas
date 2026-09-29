@@ -14,8 +14,8 @@ I am a **Computer Science graduate** from the **Institute of Space Technology (I
 | :--- | :--- |
 | **Languages** | Python, C++, Node.js, TypeScript, JavaScript (React Native), Java, Express.js  |
 | **AI & Automation** | RAG (Retrieval Augmented Generation), n8n, AI Model Training, Image Text Matching |
-| **Data & Web** | PostgreSQL, SQL, Web Scraping (BeautifulSoup/Requests), HTML/CSS, Tailwind, MongoDB |Restful APIs| 
-| **Tools & OS** | Linux (CLI), Git/GitHub, Android, Qt Framework, .NET | Auth2| Unit Testing
+| **Data & Web** | PostgreSQL, SQL, Web Scraping (BeautifulSoup/Requests), HTML/CSS, Tailwind, MongoDB | RESTful APIs | 
+| **Tools & OS** | Linux (CLI), Git/GitHub, Android, Qt Framework, .NET | OAuth2 | Unit Testing
 ---
 
 ## 🚀 Professional Experience
@@ -36,7 +36,7 @@ I am a **Computer Science graduate** from the **Institute of Space Technology (I
 ### **AI Developer Intern** | *ClickTake Technologies* 
 *(April 2026 – june 2026)*
 *   Architecting an **AI-powered multi-tenant platform** to automate task assignments and project lifecycle management for large-scale organizations.
-*   Developing a **privacy-focused time tracker for Employee** featuring real-time activity monitoring with seamless synchronization across web and mobile environments.
+*   Developing a **privacy-focused time tracker for employees ** featuring real-time activity monitoring with seamless synchronization across web and mobile environments.
 
 ### **Strategic Partnerships Manager & AI Automation Intern** | *TheEduAssist* 
 *(Jan 2026 – April 2026)*
@@ -91,7 +91,7 @@ Engineered a scalable, multi-tenant clinic management system designed to streaml
 ### 📅 **Task Scheduling System**
 **High-Performance Desktop Utility (C++/Qt)**
 *   **Architectural Overview:** Developed a robust task management environment using **C++** and the **Qt Framework**, adhering to strict Object Oriented Programming (OOP) principles and optimized memory management.
-*   **Technical Innovation:** Optimized state management by implementing custom **Data Structures** specifically Priority Queues for importance-based sorting and Doubly Linked Lists for seamless undo/redo functionality and dynamic task handling.
+*   **Technical Innovation:** Optimized state management by implementing custom **Data Structures**, specifically Priority Queues for importance-based sorting and Doubly Linked Lists for seamless undo/redo functionality and dynamic task handling.
 
 ### 🚗 **Car Rental System**
 **Relational Database & Transactional Management System**
@@ -107,4 +107,5 @@ Engineered a scalable, multi-tenant clinic management system designed to streaml
 - https://fire-to-feast-forge.lovable.app
 - https://mango-splosion-studio.lovable.app
 - https://pia-upgrade-studio.lovable.app/
-- 
+- https://warm-treacle-cf201e.netlify.app/
+

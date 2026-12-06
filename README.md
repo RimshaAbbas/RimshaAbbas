@@ -19,17 +19,6 @@ Building intelligent RAG systems, scalable full-stack web apps, and cross-platfo
     <img src="https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-10B981?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
   </a>
 </p>
-
-### What Changed & Why It Works:
-* **LinkedIn Button:** Now points directly to `[https://www.linkedin.com/in/rimsha-abbas-60652b293/](https://www.linkedin.com/in/rimsha-abbas-60652b293/)` instead of your email[cite: 2, 4].
-* **Gmail Button:** Uses `[https://mail.google.com/mail/?view=cm&fs=1&to=](https://mail.google.com/mail/?view=cm&fs=1&to=)...` so clicking it opens a ready-to-send Gmail compose window directly in the browser[cite: 2].
-* **GitHub & Portfolio Buttons:** Added matching `for-the-badge` buttons linking directly to your GitHub profile and live portfolio[cite: 2].
-* **Location Button:** Fixed the Google Maps URL (`Islamabad,+Pakistan`) so it opens Islamabad directly on Google Maps[cite: 2, 4].
-* **HTML `<a>` + `<img>` Tags:** Ensures GitHub renders them side-by-side as crisp, clickable buttons that open cleanly in a new tab.
-
-I am a **Computer Science graduate** from the **Institute of Space Technology (IST)**, specializing in AI, Web Developer, Automation, and Full Stack Development. My work focuses on building scalable AI solutions from **RAG-based systems** to **automated research tools** designed to solve complex, real-world operational challenges.
-
----
 ## 🛠️ Technical Arsenal
 
 | Category | Technologies |

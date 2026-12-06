@@ -4,7 +4,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](mailto:rimshaabbas2006@gmail.com) 
 [![Location](https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-green)](https://www.google.com/maps/place/Islamabad)
 
-I am a **Computer Science graduate** from the **Institute of Space Technology (IST)**, specializing in AI, Web Developer, Automation, and Full Stack Development. My work focuses on building scalable AI solutions from **RAG-based systems** to **automated research tools** designed to solve complex, real world operational challenges.
+I am a **Computer Science graduate** from the **Institute of Space Technology (IST)**, specializing in AI, Web Developer, Automation, and Full Stack Development. My work focuses on building scalable AI solutions from **RAG-based systems** to **automated research tools** designed to solve complex, real-world operational challenges.
 
 ---
 
@@ -19,6 +19,12 @@ I am a **Computer Science graduate** from the **Institute of Space Technology (I
 ---
 
 ## 🚀 Professional Experience
+
+### 💻 Full Stack & Mobile App Developer | Self-Employed *(Sep 2026 – Present)*
+Independently architecting and developing cross-platform mobile and web applications:
+- **Personal Health Coach App:** Mobile app featuring camera-based height estimation, real-time step tracking, and automated meal and hydration reminders.
+- **Personal Diary Vault App:** PIN-protected multimedia journaling app supporting audio, video, and photo entries.
+- **To-Do List Ecosystem:** Cross-platform mobile task manager paired with a synchronized web platform.
 
 ### **Junior Web  Developer** | *Skill IT Agency* 
 *(June 2026 – August 2026)*

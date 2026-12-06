@@ -1,8 +1,31 @@
-# Hi there, I'm Rimsha Abbas 👋 
+# Hi, I'm Rimsha Abbas 👋
+### Full Stack & AI Engineer | Cross-Platform Mobile & Web Developer
+Building intelligent RAG systems, scalable full-stack web apps, and cross-platform mobile experiences.
 
-### Web Developer | AI Developer | Full Stack Development
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](mailto:rimshaabbas2006@gmail.com) 
-[![Location](https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-green)](https://www.google.com/maps/place/Islamabad)
+<p align="left">
+  <a href="https://www.linkedin.com/in/rimsha-abbas-60652b293/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rimshaabbas2006@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-Message%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://github.com/RimshaAbbas" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://rimshaabbas.github.io/PORTFOLIO" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Live%20Site-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.google.com/maps/place/Islamabad,+Pakistan" target="_blank">
+    <img src="https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-10B981?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  </a>
+</p>
+
+### What Changed & Why It Works:
+* **LinkedIn Button:** Now points directly to `[https://www.linkedin.com/in/rimsha-abbas-60652b293/](https://www.linkedin.com/in/rimsha-abbas-60652b293/)` instead of your email[cite: 2, 4].
+* **Gmail Button:** Uses `[https://mail.google.com/mail/?view=cm&fs=1&to=](https://mail.google.com/mail/?view=cm&fs=1&to=)...` so clicking it opens a ready-to-send Gmail compose window directly in the browser[cite: 2].
+* **GitHub & Portfolio Buttons:** Added matching `for-the-badge` buttons linking directly to your GitHub profile and live portfolio[cite: 2].
+* **Location Button:** Fixed the Google Maps URL (`Islamabad,+Pakistan`) so it opens Islamabad directly on Google Maps[cite: 2, 4].
+* **HTML `<a>` + `<img>` Tags:** Ensures GitHub renders them side-by-side as crisp, clickable buttons that open cleanly in a new tab.
 
 I am a **Computer Science graduate** from the **Institute of Space Technology (IST)**, specializing in AI, Web Developer, Automation, and Full Stack Development. My work focuses on building scalable AI solutions from **RAG-based systems** to **automated research tools** designed to solve complex, real-world operational challenges.
 

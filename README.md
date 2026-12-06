@@ -10,13 +10,15 @@ I am a **Computer Science graduate** from the **Institute of Space Technology (I
 
 ## 🛠️ Technical Arsenal
 
+## 🛠️ Technical Arsenal
+
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | Python, C++, Node.js, TypeScript, JavaScript (React Native), Java, Express.js  |
-| **AI & Automation** | RAG (Retrieval Augmented Generation), n8n, AI Model Training, Image Text Matching |
-| **Data & Web** | PostgreSQL, SQL, Web Scraping (BeautifulSoup/Requests), HTML/CSS, Tailwind, MongoDB | RESTful APIs | 
-| **Tools & OS** | Linux (CLI), Git/GitHub, Android, Qt Framework, .NET | OAuth2 | Unit Testing
----
+| **Languages** | Python, C++, C#, TypeScript, JavaScript, Java, SQL |
+| **Frontend & Mobile** | React.js, Next.js, Angular, React Native (Expo), HTML5/CSS3, Tailwind CSS, Bootstrap, Three.js, WebGL |
+| **Backend & AI** | Node.js, Express.js, FastAPI, ASP.NET Core, RAG Pipelines, LangChain, Celery, n8n, AI Model Training, Image-Text Matching, REST APIs |
+| **Databases & Scraping** | PostgreSQL (`pgvector`), Supabase, Neon Database, MongoDB, Web Scraping (BeautifulSoup, Selenium, Requests) |
+| **DevOps, Tools & OS** | Docker, Git/GitHub, CI/CD, Vercel, Linux (CLI), Android, Qt Framework, .NET, Webflow |
 
 ## 🚀 Professional Experience
 
@@ -78,6 +80,18 @@ Engineered a scalable, multi-tenant clinic management system designed to streaml
 **Multi-Tenant SaaS Infrastructure**
 *   **Architectural Overview:** A multi-tenant employee management system that streamlines organization-wide operations by enabling tenant isolation, role-based access control (RBAC), and secure user authentication. Built with a high-performance FastAPI and PostgreSQL backend alongside a responsive React and TypeScript frontend, the platform features complete workflows for attendance, time-tracking, project management, file policy document uploads, and dynamic announcements. To optimize performance and developer experience, it incorporates Celery for background task processing (such as notifications and asynchronous jobs), along with automated Alembic database migrations, seed scripts, and Vite proxying for rapid development and tenant onboarding.
 *   **Technical Innovation:** Integrated an automated financial module for milestone based billing and payroll processing, supported by a real time activity monitoring engine to track project health and resource allocation.
+
+### 🩺 Personal Health Coach App
+* **Tech Stack:** React Native (Expo), TypeScript, Camera & Sensor APIs
+* Cross-platform mobile wellness application featuring camera-based height-to-weight estimation, real-time step tracking, voice input, and automated bilingual meal and hydration reminders.
+
+### 🔒 Personal Diary Vault
+* **Tech Stack:** React Native (Expo), TypeScript, Local Storage / Media APIs
+* PIN-protected multimedia journaling mobile app with date-organized entries, supporting live camera capture, gallery photo uploads, and audio/video recording.
+
+### ✅ Synchronized To-Do List Ecosystem
+* **Tech Stack:** React Native (Expo), React.js, TypeScript
+* Cross-platform mobile task manager paired with a real-time synchronized web interface for seamless daily task organization across devices.
 
 ### 🔍 **Multi-Vendor eCommerce Platform**
 **A premium, neon-styled multi-vendor e-commerce platform built with Node.js and PostgreSQL featuring secure customer, vendor, and admin controls**

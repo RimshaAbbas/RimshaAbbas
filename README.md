@@ -7,9 +7,6 @@
 I am a **Computer Science graduate** from the **Institute of Space Technology (IST)**, specializing in AI, Web Developer, Automation, and Full Stack Development. My work focuses on building scalable AI solutions from **RAG-based systems** to **automated research tools** designed to solve complex, real-world operational challenges.
 
 ---
-
-## 🛠️ Technical Arsenal
-
 ## 🛠️ Technical Arsenal
 
 | Category | Technologies |
@@ -69,7 +66,7 @@ Independently architecting and developing cross-platform mobile and web applicat
 ### 🤖 **AURA: Advanced University Response Assistant(FYP)**
 ** RAG AI Ecosystem**
  **Architectural Overview:** AURA is a full-stack, enterprise-grade RAG platform designed for automated knowledge retrieval, multi-modal document processing, academic merit evaluation, and spatial navigation. The platform processes raw structured/unstructured documents via a Python FastAPI service utilizing MinerU and Gemini Vision, generating 768-dimensional embeddings stored in Supabase PostgreSQL (pgvector). Using intent-based query routing and synonym expansion, AURA retrieves grounded document context to drive Gemini 2.5 Pro responses. Additional technical features include a dual-mode campus navigation service (combining server-side Dijkstra’s Algorithm with the Google Maps Routes API) and an administrative analytics dashboard for tracking knowledge gaps and latency.
- **Technical Innovation:** Developed a secure, rolebased Administrative Dashboard that enables real-time synchronization of the knowledge base and provides granular analytics on system latency and response accuracy.
+ **Technical Innovation:** Developed a secure, role based Administrative Dashboard that enables real-time synchronization of the knowledge base and provides granular analytics on system latency and response accuracy.
 
 ###  **Hospital Operating System (Multi-Tenant Platform)**
 
@@ -115,7 +112,7 @@ Engineered a scalable, multi-tenant clinic management system designed to streaml
 
 ### 🚗 **Car Rental System**
 **Relational Database & Transactional Management System**
-*   **Architectural Overview:** Designed a normalized relational database schema in **MySQL** to handle complex entity relationships between clients, vehicle inventory, and multi day rental transactions.
+*   **Architectural Overview:** Designed a normalized relational database schema in **MySQL** to handle complex entity relationships between clients, vehicle inventory, and multi-day rental transactions.
 *   **Technical Innovation:** Implemented strict referential integrity constraints and stored procedures to eliminate data anomalies, paired with a **PHP**-driven responsive web interface for optimized administrative oversight.
 
 
